@@ -1,2 +1,2 @@
 # sg_sync
-Saldo -> GSheet data sync for my personal finances data
+[Saldo](https://play.google.com/store/apps/details?id=com.saldo.finance&hl=en) -> GSheet data sync for my personal finances data
