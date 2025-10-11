@@ -6,6 +6,19 @@ use std::{
     io::Write,
 };
 
+// TODO: config should be in config dir in toml
+
+// TODO: commands
+// sg_sync login saldo # input, encrypt, and store API token; if token exists, report that and exit
+// sg_sync login saldo -f (--force) # override existing token
+// sg_sync login google # similar to saldo
+// sg_sync login google -f (--force) # similar to saldo
+// sg_sync range # only column range is allowed
+// sg_sync range RANGE_EXPR # must not be the same column as cat_col
+// sg_sync cal_col
+// sg_sync cat_col COLUMN_NAME # must not be the same column as range
+// sg_sync sync
+
 #[derive(Debug, Parser)]
 #[command(about = "Saldo app -> GSheet sync", long_about = None)]
 pub struct Cli {
